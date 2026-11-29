@@ -55,15 +55,18 @@
 
  <section class="content-box">
     <h2>My Skills</h2>
-     <p>
-          I am currently working on my coding skills,
-          web development and technical problem solving.
-     </p>
-    </section>
 
-    <a class="button-link" href="about.html">
-            Learn More About Me
-                </a>
+    <button type="button" id="skillsButton"
+        aria-expanded="false"
+        aria-controls="skillsContent">
+        Show Skills
+    </button>
+
+    <p id="skillsContent" hidden>
+        I am currently working on my coding skills,
+        web development and technical problem solving.
+    </p>
+</section>
 
     <section class="content-box">
         <h2>My Github</h2>
@@ -77,6 +80,13 @@
             rel="noopener noreferrer">
              Visit My Github (opens in a new tab)
          </a>
+
+<button type="button" id="githubButton">
+    Load GitHub Stats
+</button>
+
+<p id="githubResult" role="status"></p>
+
      </section>
 
     <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png"
@@ -90,6 +100,6 @@
     <footer>
         <p>&copy; 2026 Alfredo Gonzalez. All rights reserved.</p>
     </footer>
+    <script src="main.js"></script>
 </body>
 </html>
-
