@@ -114,3 +114,51 @@ img {
         grid-template-columns: 1fr;
     }
 }
+
+
+button {
+    background-color: #2f0864;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #086060;
+}
+
+
+
+.error {
+    color: #b00020;
+    font-size: 14px;
+    display: block;
+}
+
+[aria-invalid="true"] {
+    border: 2px solid #b00020;
+}
+
+#formStatus {
+    color: #086060;
+    font-weight: bold;
+}
+
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #2f0864;
+    outline-offset: 3px;
+}
+
+
+#githubResult {
+    font-weight: bold;
+    color: #2f0864;
+}
