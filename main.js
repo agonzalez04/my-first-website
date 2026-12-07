@@ -59,11 +59,12 @@ const contactForm = document.querySelector("#contactForm");
 if (contactForm) {
 
     const nameInput = document.querySelector("#name");
-    const emailInput = document.querySelector("#email");
-    const messageInput = document.querySelector("#message");
-    const formStatus = document.querySelector("#formStatus");
+const emailInput = document.querySelector("#email");
+const subjectInput = document.querySelector("#subject");
+const messageInput = document.querySelector("#message");
+const formStatus = document.querySelector("#formStatus");
 
-    const fields = [nameInput, emailInput, messageInput];
+   const fields = [nameInput, emailInput, subjectInput, messageInput];
 
     function validateField(field) {
 
