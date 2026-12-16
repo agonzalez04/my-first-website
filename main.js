@@ -29,7 +29,7 @@ if (hour < 12) {
 
 greeting.style.textAlign = "center";
 greeting.style.padding = "15px";
-greeting.style.color = "#2f0864";
+greeting.style.color = "#ffd700";
 greeting.textContent += " - JavaScript is working!";
 document.body.appendChild(greeting);
 
